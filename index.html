@@ -1,0 +1,1191 @@
+<!DOCTYPE html><html lang="en"><head>
+
+<meta charset="UTF-8">
+<title>Arabeasy · Camelverse — 5-Minute Pitch</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#3A0F4D">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800;900&amp;family=Cairo:wght@700;800&amp;display=swap" rel="stylesheet">
+
+<script type="application/json" id="speaker-notes">
+[
+"I'm Saeed Almheiri, co-founder of Arabeasy. Five minutes, one ask: 420 thousand to take a culturally rooted GCC racing IP global. Six hundred thousand players already validated it.",
+"Why now. Global gaming is 188 billion. Sixty million MENA gamers. Zero percent of the top hundred regional games are made locally. Five billion a year flows out. Dubai's DPG 33 is putting infrastructure behind closing that gap.",
+"The moat is authentic, founder-led Emirati IP. I'm Saeed, my co-founder Alia is my sister. Mechanics copy in three months. An IP rooted in real heritage, with founders born into it, cannot.",
+"Six hundred thousand players, organically, in four months on Roblox. Ninety-five percent rating. Eighteen-minute sessions. Fifty-five thousand AED in cosmetic revenue. Top markets: US, Indonesia, KSA, Russia, UAE.",
+"This is not a single game. One world, four product lines: Roblox POC live, Unity v2 building, animated IP and licensing as the long arc. Today is about the game — the game unlocks the rest.",
+"Five seconds to learn. Choose a hero, warm-up to the rhythm, race three to five minutes, earn cosmetics, bond with your camel. Twelve players. The loop scales for ten years.",
+"Thirteen hero camels across four tiers. The Golden Rule: higher tiers aren't stronger, they're sharper. Skill over spend. An ensemble IP — every camel is a co-equal hero.",
+"Ten launch tracks across the GCC. Real landmarks: Burj Khalifa to Al Ain Oasis. Three more in expansion, plus seasonal loops. Content nobody else can credibly make.",
+"Nobody owns this category. Mario Kart is closed. Forza is adult. Pet Sim is Roblox-locked. We fuse hero racing with rhythm and heritage IP. We invent the box.",
+"Cosmetic-only — already proven on Roblox. We launch into seasons: Eid, National Day, Khareef. Three-stage funnel running today: Roblox plus TikTok top, Game Forward and DEF mid, cultural moments bottom.",
+"Twelve months with Cubix. Mobile-first launch Q2 2027, PC Q3, and we aim to get into the Xbox and PlayStation developer programs in Q4. Three risks — production, discoverability, culture — three answers: POC shipped, 600K base, Emirati founders.",
+"Four hundred and twenty thousand. Nine FTE. Twelve months. Three live-op seasons. We retain seventy to eighty-five percent revenue across every platform. Thank you — let's race together."
+]
+</script>
+
+<script src="deck-stage.js"></script>
+
+<template id="__bundler_thumbnail" data-bg-color="#4F1A64">
+  <svg viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1200" height="800" fill="#4F1A64"/>
+    <circle cx="900" cy="200" r="180" fill="#A5F600" opacity="0.9"/>
+    <text x="80" y="420" font-family="Poppins, sans-serif" font-weight="900" font-size="140" fill="#FFFFFF" letter-spacing="-4">CAMEL</text>
+    <text x="80" y="560" font-family="Poppins, sans-serif" font-weight="900" font-size="140" fill="#F58A1C" letter-spacing="-4">VERSE</text>
+    <text x="80" y="680" font-family="Poppins, sans-serif" font-weight="700" font-size="36" fill="#B295CC" letter-spacing="6">ARABEASY · 5-MIN PITCH</text>
+  </svg>
+</template>
+
+<style>
+:root {
+  --purple: #4F1A64;
+  --purple-deep: #3A0F4D;
+  --indigo: #5A41FF;
+  --lime: #A5F600;
+  --tangerine: #F58A1C;
+  --lavender: #B295CC;
+  --lav-soft: #D9C5E5;
+  --white: #FFFFFF;
+  --ink: #1A0822;
+  --rule: rgba(255,255,255,.18);
+  --f-display: "Poppins", system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+
+deck-stage > section {
+  background: var(--purple);
+  color: var(--white);
+  font-family: var(--f-display);
+  padding: 60px 80px;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  overflow: hidden;
+}
+deck-stage > section.indigo { background: var(--indigo); }
+deck-stage > section.purple-deep { background: var(--purple-deep); }
+
+/* Topbar */
+.topbar {
+  display: flex; justify-content: space-between; align-items: center;
+  padding-bottom: 16px;
+  border-bottom: 2px solid var(--lime);
+}
+.topbar .brand {
+  font-family: var(--f-display); font-weight: 800;
+  font-size: 14px; letter-spacing: .18em; color: var(--white);
+}
+.topbar .brand .arabeasy { color: var(--lime); }
+.topbar .brand .sep { color: var(--lavender); margin: 0 10px; }
+.topbar .meta {
+  font-family: var(--f-display); font-weight: 600;
+  font-size: 12px; letter-spacing: .14em; color: var(--lavender);
+}
+
+/* Foot */
+.foot {
+  margin-top: auto;
+  padding-top: 18px;
+  border-top: 1px solid var(--rule);
+  display: flex; justify-content: space-between;
+  font-family: var(--f-display); font-weight: 600;
+  font-size: 12px; letter-spacing: .14em; color: var(--lavender);
+}
+.foot .accent { color: var(--lime); font-weight: 800; }
+
+/* Display headlines */
+.h-display {
+  font-family: var(--f-display); font-weight: 800;
+  color: var(--lime);
+  font-size: 96px; line-height: .98; letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+.h-display.lg { font-size: 128px; }
+.h-display.sm { font-size: 72px; }
+.h-display.white { color: var(--white); }
+.h-display.tangerine { color: var(--tangerine); }
+.h-display em { font-style: italic; color: var(--white); }
+.h-display.tangerine em { color: var(--lime); font-style: normal; }
+
+.eyebrow {
+  font-family: var(--f-display); font-weight: 700;
+  font-size: 14px; letter-spacing: .18em; text-transform: uppercase;
+  color: var(--tangerine);
+  display: inline-flex; align-items: center; gap: 10px;
+}
+.eyebrow::before {
+  content: ""; width: 32px; height: 2px; background: var(--tangerine);
+}
+.eyebrow.lime { color: var(--lime); }
+.eyebrow.lime::before { background: var(--lime); }
+.eyebrow.white { color: var(--white); }
+.eyebrow.white::before { background: var(--white); }
+
+/* Tag */
+.tag {
+  display: inline-block;
+  padding: 9px 18px; border-radius: 999px;
+  font-family: var(--f-display); font-weight: 700;
+  font-size: 12px; letter-spacing: .14em; text-transform: uppercase;
+  background: var(--tangerine); color: var(--purple-deep);
+}
+.tag.lime { background: var(--lime); }
+.tag.outline { background: transparent; border: 1.5px solid var(--lavender); color: var(--white); }
+
+/* Decorative circle */
+.lav-circle {
+  position: absolute; border-radius: 50%;
+  background: var(--lavender);
+  opacity: .15;
+  pointer-events: none;
+}
+
+/* MEGA stat */
+.mega { font-family: var(--f-display); font-weight: 900; font-size: 360px; line-height: .82; color: var(--lime); letter-spacing: -.04em; }
+.mega .unit { font-size: 140px; color: var(--white); }
+.mega.tangerine { color: var(--tangerine); }
+
+/* Polaroid */
+.polaroid { background: #fff; padding: 14px 14px 18px; border-radius: 4px; box-shadow: 0 24px 48px rgba(0,0,0,.4); display: inline-block; }
+.polaroid .frame { width: 100%; aspect-ratio: 9/16; overflow: hidden; background: #000; border-radius: 2px; }
+.polaroid .frame.wide { aspect-ratio: 4/3; }
+.polaroid .frame img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.polaroid .cap { display: flex; justify-content: space-between; margin-top: 12px; font-family: var(--f-display); font-weight: 800; font-size: 10px; letter-spacing: .14em; color: var(--purple-deep); text-transform: uppercase; }
+.polaroid .cap .live { display: inline-flex; align-items: center; gap: 6px; }
+.polaroid .cap .live::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: #ff3b30; box-shadow: 0 0 0 0 rgba(255,59,48,.6); animation: pulse 1.5s infinite; }
+@keyframes pulse { 0%{box-shadow:0 0 0 0 rgba(255,59,48,.6);} 70%{box-shadow:0 0 0 8px rgba(255,59,48,0);} 100%{box-shadow:0 0 0 0 rgba(255,59,48,0);} }
+
+/* Loop steps with arrows */
+.loop-row { display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; align-items: stretch; position: relative; }
+.loop-step {
+  padding: 28px 22px 24px; border-radius: 18px;
+  background: rgba(255,255,255,.07);
+  border: 1px solid var(--rule);
+  text-align: left;
+  position: relative;
+  display: flex; flex-direction: column; gap: 6px;
+}
+.loop-step.hot { background: var(--lime); border-color: transparent; }
+.loop-step .icn { font-size: 38px; line-height: 1; margin-bottom: 12px; }
+.loop-step .nn { font-family: var(--f-display); font-weight: 800; font-size: 12px; letter-spacing: .18em; color: var(--lime); }
+.loop-step.hot .nn { color: var(--purple); }
+.loop-step .tt { font-family: var(--f-display); font-weight: 800; font-size: 26px; color: var(--white); margin-top: 8px; line-height: 1; }
+.loop-step.hot .tt { color: var(--purple); }
+.loop-step .ss { font-family: var(--f-display); font-weight: 600; font-size: 13px; color: var(--lavender); margin-top: 6px; line-height: 1.3; }
+.loop-step.hot .ss { color: var(--purple-deep); }
+.loop-step .arr {
+  position: absolute; right: -14px; top: 50%; transform: translateY(-50%);
+  width: 24px; height: 24px; border-radius: 50%;
+  background: var(--tangerine); color: var(--purple-deep);
+  display: flex; align-items: center; justify-content: center;
+  font-weight: 900; font-size: 14px; z-index: 2;
+}
+.loop-step:last-child .arr { display: none; }
+
+/* Hero strip on slide 6 */
+.hero-strip { display: grid; grid-template-columns: repeat(7, 1fr); gap: 8px; }
+.hero-cell { background: rgba(255,255,255,.05); border: 1px solid var(--rule); border-radius: 10px; aspect-ratio: 3/4; overflow: hidden; position: relative; }
+.hero-cell img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.hero-cell .nm { position: absolute; left: 6px; right: 6px; bottom: 6px; font-family: var(--f-display); font-weight: 800; font-size: 10px; color: var(--white); text-shadow: 0 2px 8px rgba(0,0,0,.85); letter-spacing: .04em; }
+
+/* Founder card */
+.founder { display: flex; gap: 24px; align-items: center; }
+.founder .ph { width: 180px; height: 180px; border-radius: 50%; overflow: hidden; flex-shrink: 0; }
+.founder .ph img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.founder.saeed .ph { border: 3px solid var(--lime); }
+.founder.alia .ph { border: 3px solid var(--tangerine); }
+.founder .nm { font-family: var(--f-display); font-weight: 800; font-size: 26px; color: var(--white); }
+.founder .role { font-family: var(--f-display); font-weight: 800; font-size: 12px; letter-spacing: .18em; margin-top: 6px; }
+.founder.saeed .role { color: var(--lime); }
+.founder.alia .role { color: var(--tangerine); }
+.founder .bio { font-family: var(--f-display); font-weight: 600; font-size: 14px; color: var(--lavender); margin-top: 12px; line-height: 1.4; max-width: 24ch; }
+
+/* Page numeral */
+.page-num {
+  position: absolute; bottom: 22px; right: 80px;
+  font-family: "Cairo", serif; font-weight: 300; font-size: 22px;
+  color: var(--lav-soft); letter-spacing: .04em;
+}
+
+/* Cover lockup */
+.cover-mark {
+  font-family: var(--f-display); font-weight: 800;
+  font-size: 152px; line-height: .92; color: var(--tangerine);
+  letter-spacing: -.03em;
+}
+
+/* Stat row */
+.stat-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; border-top: 1px solid var(--rule); }
+.stat-row .col { padding: 24px 24px 0 0; border-right: 1px solid var(--rule); }
+.stat-row .col:last-child { border-right: none; padding-right: 0; padding-left: 24px; }
+.stat-row .col:first-child { padding-left: 0; }
+.stat-row .num { font-family: var(--f-display); font-weight: 900; font-size: 80px; line-height: 1; color: var(--lime); letter-spacing: -.02em; }
+.stat-row .num.tang { color: var(--tangerine); }
+.stat-row .num.white { color: var(--white); }
+.stat-row .lab { font-family: var(--f-display); font-weight: 700; font-size: 12px; letter-spacing: .14em; color: var(--lavender); text-transform: uppercase; margin-top: 10px; }
+
+/* Mini card on slide 6 */
+.mini-card { padding: 22px; border-radius: 14px; background: rgba(255,255,255,.06); border: 1px solid var(--rule); }
+.mini-card .lab { font-family: var(--f-display); font-weight: 800; font-size: 11px; letter-spacing: .18em; color: var(--lime); }
+.mini-card .val { font-family: var(--f-display); font-weight: 800; font-size: 26px; color: var(--white); margin-top: 6px; line-height: 1.05; }
+.mini-card .sub { font-family: var(--f-display); font-weight: 600; font-size: 13px; color: var(--lavender); margin-top: 6px; }
+
+/* Timeline pills row */
+.tl-row { display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; align-items: stretch; }
+.tl-step { padding: 18px 16px; border-radius: 14px; background: rgba(255,255,255,.06); border: 1px solid var(--rule); }
+.tl-step.launch { background: var(--lime); border-color: transparent; }
+.tl-step .qq { font-family: var(--f-display); font-weight: 800; font-size: 11px; letter-spacing: .14em; color: var(--lime); }
+.tl-step.launch .qq { color: var(--purple); }
+.tl-step .lb { font-family: var(--f-display); font-weight: 800; font-size: 18px; color: var(--white); margin-top: 8px; line-height: 1.1; }
+.tl-step.launch .lb { color: var(--purple); }
+
+/* Competitive landscape */
+.comp-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 20px; }
+.comp-cell { padding: 26px; border-radius: 18px; background: rgba(255,255,255,.06); border: 1px solid var(--rule); }
+.comp-cell .cat { font-family: var(--f-display); font-weight: 800; font-size: 11px; letter-spacing: .18em; color: var(--lavender); text-transform: uppercase; }
+.comp-cell .nm { font-family: var(--f-display); font-weight: 800; font-size: 30px; color: var(--white); margin-top: 8px; line-height: 1; }
+.comp-cell .why { font-family: var(--f-display); font-weight: 600; font-size: 14px; color: var(--lavender); margin-top: 12px; line-height: 1.4; }
+.comp-hero { margin-top: 16px; padding: 32px 36px; border-radius: 22px; background: var(--lime); display: grid; grid-template-columns: auto 1fr auto; gap: 28px; align-items: center; }
+.comp-hero .cat { font-family: var(--f-display); font-weight: 800; font-size: 11px; letter-spacing: .18em; color: var(--purple-deep); text-transform: uppercase; }
+.comp-hero .nm { font-family: var(--f-display); font-weight: 800; font-size: 56px; color: var(--purple); letter-spacing: -.02em; line-height: 1; }
+.comp-hero .why { font-family: var(--f-display); font-weight: 700; font-size: 16px; color: var(--purple-deep); line-height: 1.35; max-width: 520px; }
+.comp-hero .badge { font-family: var(--f-display); font-weight: 800; font-size: 11px; letter-spacing: .18em; color: var(--purple); padding: 12px 18px; border: 2px solid var(--purple); border-radius: 999px; white-space: nowrap; }
+
+/* Hero grid full (slide 7) */
+.hero-grid-full { display: grid; grid-template-columns: repeat(7, 1fr); gap: 12px; }
+.hero-grid-full .hero-cell { aspect-ratio: 3/4; border-radius: 12px; }
+.hero-grid-full .hero-cell .tier { position: absolute; top: 8px; left: 8px; font-family: var(--f-display); font-weight: 800; font-size: 9px; letter-spacing: .14em; padding: 3px 8px; border-radius: 999px; background: var(--lavender); color: var(--purple); text-transform: uppercase; }
+.hero-grid-full .hero-cell.advanced .tier { background: var(--tangerine); color: var(--purple-deep); }
+.hero-grid-full .hero-cell.special .tier { background: var(--lime); color: var(--purple-deep); }
+.hero-grid-full .hero-cell.legendary .tier { background: var(--white); color: var(--purple-deep); }
+
+/* Track table */
+.track-table { display: grid; grid-template-columns: 220px 1fr 80px; gap: 14px 28px; margin-top: 28px; }
+.track-row { display: contents; }
+.track-row .ph { font-family: var(--f-display); font-weight: 800; font-size: 13px; letter-spacing: .14em; color: var(--lime); padding-top: 16px; }
+.track-row .ph .pn { display: block; font-size: 22px; color: var(--white); letter-spacing: -.01em; margin-top: 4px; }
+.track-row .cities { display: flex; flex-wrap: wrap; gap: 8px; padding: 12px 0; }
+.track-row .cities span { padding: 6px 14px; border-radius: 999px; background: rgba(255,255,255,.08); border: 1px solid var(--rule); font-family: var(--f-display); font-weight: 600; font-size: 14px; color: var(--white); }
+.track-row.featured .cities span { background: var(--lime); color: var(--purple-deep); border-color: transparent; font-weight: 800; }
+.track-row.featured .ph { color: var(--tangerine); }
+.track-row .ct { font-family: var(--f-display); font-weight: 800; font-size: 52px; color: var(--lime); text-align: right; line-height: 1; }
+.track-row.featured .ct { color: var(--tangerine); }
+
+/* Vision arc — primary row (LIVE + BUILD) */
+.arc-primary { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 32px; }
+.arc-primary .arc-stage { padding: 36px 38px; border-radius: 24px; min-height: 280px; display: flex; flex-direction: column; justify-content: space-between; }
+.arc-primary .arc-stage.live { background: var(--lime); border-color: transparent; }
+.arc-primary .arc-stage.build { background: var(--tangerine); border-color: transparent; }
+.arc-primary .arc-stage.live .when, .arc-primary .arc-stage.build .when { color: var(--purple-deep); font-size: 13px; }
+.arc-primary .arc-stage.live .lbl, .arc-primary .arc-stage.build .lbl { color: var(--purple); font-size: 64px; margin: 14px 0 18px; letter-spacing: -.02em; }
+.arc-primary .arc-stage.live .desc, .arc-primary .arc-stage.build .desc { color: var(--purple-deep); font-size: 22px; font-weight: 700; line-height: 1.3; }
+.arc-primary .arc-stage.live .desc strong { color: var(--purple); font-weight: 900; }
+
+/* Secondary row (EXPLORE + LONG ARC) — quieter, smaller */
+.arc-secondary { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 14px; padding-top: 22px; border-top: 1px solid var(--rule); }
+.arc-secondary-eyebrow { font-family: var(--f-display); font-weight: 800; font-size: 10px; letter-spacing: .22em; color: var(--lavender); text-transform: uppercase; grid-column: 1 / -1; margin-bottom: -4px; }
+.arc-secondary .arc-stage { padding: 18px 22px; border-radius: 14px; background: rgba(255,255,255,.04); border: 1px solid var(--rule); display: grid; grid-template-columns: auto 1fr; gap: 18px; align-items: center; }
+.arc-secondary .arc-stage .when { font-family: var(--f-display); font-weight: 800; font-size: 10px; letter-spacing: .16em; color: var(--lavender); white-space: nowrap; }
+.arc-secondary .arc-stage .lbl { font-family: var(--f-display); font-weight: 800; font-size: 18px; color: var(--white); margin: 0; line-height: 1; }
+.arc-secondary .arc-stage .desc { font-family: var(--f-display); font-weight: 600; font-size: 12px; color: var(--lavender); line-height: 1.3; grid-column: 2; }
+.arc-secondary .arc-stage > div:nth-child(2) { grid-row: 1; }
+
+/* Risks compact */
+.risk-row { display: grid; grid-template-columns: 60px 1.1fr 1.2fr; gap: 20px; padding: 20px 0; border-bottom: 1px solid var(--rule); align-items: start; }
+.risk-row .nn { font-family: "Cairo", serif; font-weight: 300; font-size: 44px; color: var(--lav-soft); line-height: 1; }
+.risk-row .risk .cat { font-family: var(--f-display); font-weight: 800; font-size: 11px; letter-spacing: .18em; color: var(--lime); display: block; margin-bottom: 8px; }
+.risk-row .risk .what { font-family: var(--f-display); font-weight: 800; font-size: 22px; color: var(--white); line-height: 1.15; }
+.risk-row .mit { font-family: var(--f-display); font-weight: 600; font-size: 15px; color: var(--lavender); line-height: 1.45; padding-top: 18px; }
+
+/* Budget mini */
+.budget-mini { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 28px; }
+.budget-mini .b { padding: 22px; border-radius: 16px; background: rgba(255,255,255,.06); border: 1px solid var(--rule); }
+.budget-mini .b .pp { font-family: var(--f-display); font-weight: 900; font-size: 44px; color: var(--lime); line-height: 1; }
+.budget-mini .b.eng .pp { color: var(--tangerine); }
+.budget-mini .b .ll { font-family: var(--f-display); font-weight: 800; font-size: 14px; color: var(--white); letter-spacing: .04em; margin-top: 10px; }
+.budget-mini .b .wh { font-family: var(--f-display); font-weight: 600; font-size: 13px; color: var(--lavender); margin-top: 4px; }
+
+/* Gantt timeline */
+.gantt { display: grid; grid-template-columns: 180px repeat(6, 1fr); gap: 0; align-items: stretch; }
+.gantt .head { font-family: var(--f-display); font-weight: 800; font-size: 11px; letter-spacing: .14em; color: var(--lavender); text-transform: uppercase; padding: 0 0 14px; border-bottom: 2px solid var(--rule); text-align: center; }
+.gantt .head.first { text-align: left; color: var(--lime); }
+.gantt .row-lab { font-family: var(--f-display); font-weight: 800; font-size: 14px; color: var(--white); padding: 18px 0; border-bottom: 1px solid var(--rule); display: flex; align-items: center; }
+.gantt .track { grid-column: 2 / span 6; border-bottom: 1px solid var(--rule); position: relative; min-height: 56px; display: grid; grid-template-columns: repeat(6, 1fr); }
+.gantt .track .tick { border-right: 1px dashed rgba(255,255,255,.08); }
+.gantt .track .tick:last-child { border-right: none; }
+.gantt .bar { position: absolute; top: 50%; transform: translateY(-50%); height: 26px; background: var(--lime); border-radius: 6px; display: flex; align-items: center; padding: 0 14px; font-family: var(--f-display); font-weight: 800; font-size: 11px; color: var(--purple-deep); letter-spacing: .04em; white-space: nowrap; overflow: hidden; }
+.gantt .bar.tang { background: var(--tangerine); color: var(--purple-deep); }
+.gantt .bar.lav { background: var(--lavender); color: var(--purple-deep); }
+.gantt .bar.white { background: var(--white); color: var(--purple-deep); }
+.gantt .ms { position: absolute; top: 50%; transform: translate(-50%, -50%); width: 30px; height: 30px; border-radius: 50%; background: var(--tangerine); color: var(--purple-deep); display: flex; align-items: center; justify-content: center; font-family: var(--f-display); font-weight: 900; font-size: 14px; box-shadow: 0 0 0 5px rgba(245,138,28,.25); z-index: 2; }
+
+/* Donut chart for budget */
+.donut-wrap { display: grid; grid-template-columns: 320px 1fr; gap: 48px; align-items: center; }
+.donut { width: 320px; height: 320px; position: relative; }
+.donut svg { width: 100%; height: 100%; transform: rotate(-90deg); }
+.donut .center { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
+.donut .center .total { font-family: var(--f-display); font-weight: 900; font-size: 56px; color: var(--lime); line-height: 1; letter-spacing: -.02em; }
+.donut .center .lbl { font-family: var(--f-display); font-weight: 700; font-size: 11px; letter-spacing: .18em; color: var(--lavender); text-transform: uppercase; margin-top: 8px; }
+
+.budget-legend { display: flex; flex-direction: column; gap: 18px; }
+.budget-legend .item { display: grid; grid-template-columns: 14px 1fr auto auto; gap: 16px; align-items: center; padding: 14px 0; border-bottom: 1px solid var(--rule); }
+.budget-legend .item:last-child { border-bottom: none; }
+.budget-legend .sw { width: 14px; height: 14px; border-radius: 4px; }
+.budget-legend .nm { font-family: var(--f-display); font-weight: 800; font-size: 16px; color: var(--white); }
+.budget-legend .nm .sub { display: block; font-family: var(--f-display); font-weight: 600; font-size: 12px; color: var(--lavender); margin-top: 4px; letter-spacing: .04em; }
+.budget-legend .pct { font-family: var(--f-display); font-weight: 900; font-size: 26px; color: var(--lime); line-height: 1; min-width: 60px; text-align: right; }
+.budget-legend .am { font-family: var(--f-display); font-weight: 800; font-size: 18px; color: var(--white); min-width: 80px; text-align: right; }
+
+/* ================ Web-deck presentation chrome (added) ================ */
+html, body { margin: 0; padding: 0; background: #1A0822; min-height: 100vh; min-height: 100dvh; overscroll-behavior: none; }
+body { font-family: var(--f-display); }
+
+deck-stage { display: block; min-height: 100vh; min-height: 100dvh; }
+
+/* Floating UI shell — sits above the auto-scaled stage */
+.deck-ui {
+  position: fixed; inset: 0;
+  pointer-events: none;
+  z-index: 5;
+  font-family: var(--f-display);
+}
+.deck-ui > * { pointer-events: auto; }
+
+/* Top progress bar */
+.deck-progress {
+  position: absolute; top: 0; left: 0; right: 0;
+  height: 3px; background: rgba(255,255,255,.08);
+}
+.deck-progress > i {
+  display: block; height: 100%; width: 0%;
+  background: linear-gradient(90deg, #A5F600, #F58A1C);
+  transition: width .35s cubic-bezier(.2,.7,.2,1);
+}
+
+/* Bottom toolbar */
+.deck-bar {
+  position: absolute; left: 50%; bottom: max(14px, env(safe-area-inset-bottom));
+  transform: translateX(-50%);
+  display: flex; align-items: center; gap: 10px;
+  padding: 8px 10px;
+  background: rgba(26,8,34,.72);
+  backdrop-filter: blur(14px) saturate(140%);
+  -webkit-backdrop-filter: blur(14px) saturate(140%);
+  border: 1px solid rgba(255,255,255,.12);
+  border-radius: 999px;
+  box-shadow: 0 12px 40px rgba(0,0,0,.45);
+  opacity: 0; transform: translate(-50%, 8px);
+  transition: opacity .25s ease, transform .25s ease;
+}
+.deck-ui.is-active .deck-bar { opacity: 1; transform: translate(-50%, 0); }
+
+.deck-btn {
+  appearance: none; background: transparent; border: 0;
+  color: #fff; cursor: pointer;
+  width: 36px; height: 36px; border-radius: 999px;
+  display: inline-flex; align-items: center; justify-content: center;
+  transition: background .15s ease, color .15s ease, opacity .15s ease;
+}
+.deck-btn:hover { background: rgba(255,255,255,.12); }
+.deck-btn:disabled { opacity: .35; cursor: default; }
+.deck-btn svg { width: 18px; height: 18px; display: block; }
+
+.deck-count {
+  font-family: "Cairo", serif; font-weight: 300;
+  font-size: 13px; letter-spacing: .12em;
+  color: #D9C5E5;
+  padding: 0 10px; min-width: 52px; text-align: center;
+}
+.deck-count b { color: #A5F600; font-weight: 700; }
+
+/* Tap zones for mobile (left/right halves) — only visible on touch */
+.deck-tap {
+  position: absolute; top: 0; bottom: 70px;
+  width: 38%;
+  pointer-events: auto;
+  -webkit-tap-highlight-color: transparent;
+}
+.deck-tap.left { left: 0; }
+.deck-tap.right { right: 0; }
+@media (hover: hover) and (pointer: fine) {
+  .deck-tap { display: none; }
+}
+
+/* Hide the deck-stage's own tap zones / controls — we provide our own */
+deck-stage::part(rail) { display: none; }
+
+/* Mobile: portrait gets a polite hint to rotate, but slide still scales */
+.rotate-hint {
+  position: fixed; inset: 0;
+  display: none;
+  align-items: center; justify-content: center;
+  flex-direction: column; gap: 14px;
+  background: rgba(26,8,34,.96);
+  color: #fff; text-align: center; padding: 24px;
+  z-index: 10;
+}
+.rotate-hint .ico { font-size: 48px; }
+.rotate-hint h3 { font-size: 18px; margin: 0; letter-spacing: .04em; font-weight: 800; }
+.rotate-hint p { font-size: 13px; margin: 0; color: #B295CC; max-width: 28ch; line-height: 1.45; }
+.rotate-hint button { margin-top: 10px; appearance: none; border: 1px solid rgba(255,255,255,.2); background: transparent; color: #A5F600; padding: 10px 18px; border-radius: 999px; font-weight: 800; letter-spacing: .12em; font-size: 11px; cursor: pointer; }
+@media (max-width: 700px) and (orientation: portrait) {
+  .rotate-hint:not(.dismissed) { display: flex; }
+}
+
+/* When rotate-hint is dismissed on portrait, scale the slide to fit width
+   (deck-stage already letterboxes — this just keeps things tidy) */
+@media (max-width: 700px) {
+  .deck-bar { padding: 6px 6px; }
+  .deck-btn { width: 40px; height: 40px; }
+  .deck-count { font-size: 12px; min-width: 46px; }
+}
+</style>
+</head>
+<body>
+
+<deck-stage no-rail>
+
+<!-- 01 — COVER -->
+<section data-screen-label="01 Cover">
+  <div class="topbar">
+    <div class="brand">ARABEASY <span class="sep">·</span> CAMELVERSE</div>
+    <div class="meta">DEMO DAY · GAME FORWARD 2026 · 5-MIN PITCH</div>
+  </div>
+
+  <div class="lav-circle" style="width: 600px; height: 600px; right: -150px; bottom: -150px;"></div>
+  <div class="lav-circle" style="width: 280px; height: 280px; left: 60%; top: 18%; opacity: .12;"></div>
+
+  <div style="flex: 1; display: grid; grid-template-columns: 1.05fr 1fr; gap: 60px; align-items: center; min-height: 0;">
+    <div>
+      <p class="eyebrow">A new global character IP, born from the GCC</p>
+      <h1 class="cover-mark" style="margin-top: 26px;">ARABEASY<br><span style="color: var(--lime);">CAMELVERSE</span></h1>
+      <p style="margin-top: 32px; font-family: var(--f-display); font-weight: 700; font-size: 26px; color: var(--white); line-height: 1.3; max-width: 28ch;">
+        600,000 players validated it on Roblox.<br>
+        <span style="color: var(--tangerine);">We're scaling it on Unity.</span>
+      </p>
+    </div>
+    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 18px; align-items: center;">
+      <div style="grid-column: 1 / -1; text-align: center;">
+        <img src="assets/arabeasy-logo-v2.png" alt="Arabeasy" style="width: 100%; max-width: 420px; display: block; margin: 0 auto; transform: rotate(-3deg);" />
+      </div>
+      <div style="transform: rotate(-4deg);">
+        <div class="polaroid" style="width: 100%;">
+          <div class="frame"><img src="assets/gifs/02_early_race.gif" alt="Camelverse race" /></div>
+          <div class="cap"><span class="live">LIVE</span><span>RACE START</span></div>
+        </div>
+      </div>
+      <div style="transform: rotate(4deg); margin-top: 30px;">
+        <div class="polaroid" style="width: 100%;">
+          <div class="frame"><img src="assets/gifs/03_boost_run.gif" alt="Camelverse boost" /></div>
+          <div class="cap"><span class="live">LIVE</span><span>PERFECT BOOST</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="foot">
+    <span>SAEED ALMHEIRI · ARABEASY MEDIA · DUBAI</span>
+    <span class="accent">SAEED@ARABEASYMEDIA.COM</span>
+  </div>
+</section>
+
+<!-- 02 — WHY NOW -->
+<section data-screen-label="02 Why Now">
+  <div class="topbar">
+    <div class="brand"><span class="arabeasy">ARABEASY</span> <span class="sep">·</span> WHY NOW</div>
+    <div class="meta">02 / 12</div>
+  </div>
+
+  <div class="lav-circle" style="width: 520px; height: 520px; right: -140px; top: 25%;"></div>
+
+  <div style="flex: 1; display: flex; flex-direction: column; justify-content: center; min-height: 0;">
+    <p class="eyebrow lime">Global gaming · 2025</p>
+
+    <div style="display: grid; grid-template-columns: auto 1fr; gap: 56px; align-items: end; margin-top: 18px;">
+      <div class="mega">$188<span class="unit">B</span></div>
+      <div style="padding-bottom: 36px; max-width: 460px;">
+        <div class="h-display sm" style="color: var(--white); font-size: 52px;">
+          A market awaits.<br>
+          <span style="color: var(--lime);">0% of top-100 games made locally.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="stat-row" style="margin-top: 56px;">
+      <div class="col"><div class="num">60M</div><div class="lab">MENA gamers</div></div>
+      <div class="col"><div class="num tang">$5B</div><div class="lab">Flows out / year</div></div>
+      <div class="col"><div class="num white">DPG 33</div><div class="lab">UAE infrastructure</div></div>
+      <div class="col"><div class="num">2027</div><div class="lab">Window open</div></div>
+    </div>
+  </div>
+
+  <div class="page-num">02 / 12</div>
+</section>
+
+<!-- 03 — THE MOAT -->
+<section data-screen-label="03 The Moat" class="purple-deep">
+  <div class="topbar">
+    <div class="brand"><span class="arabeasy">ARABEASY</span> <span class="sep">·</span> THE MOAT</div>
+    <div class="meta">03 / 12</div>
+  </div>
+
+  <div class="lav-circle" style="width: 380px; height: 380px; left: -100px; bottom: -80px;"></div>
+
+  <div style="flex: 1; display: grid; grid-template-columns: 1.15fr 1fr; gap: 72px; align-items: center; min-height: 0;">
+    <div>
+      <p class="eyebrow">Authentic. Founder-led. Emirati-built.</p>
+      <h2 class="h-display" style="margin-top: 24px; font-size: 104px;">A brother<br>and sister.<br><em>One studio.</em></h2>
+      <p style="margin-top: 28px; font-family: var(--f-display); font-weight: 700; font-size: 22px; color: var(--lavender); max-width: 30ch; line-height: 1.4;">
+        Mechanics copy in three months.<br>
+        <span style="color: var(--lime);">Heritage cannot.</span>
+      </p>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 32px;">
+      <div class="founder saeed">
+        <div class="ph"><img src="assets/founders/saeed.png" alt="Saeed"></div>
+        <div>
+          <div class="nm">Saeed Almheiri</div>
+          <div class="role">CEO · BROTHER</div>
+          <div class="bio">Emirati. Decade in regional gaming.</div>
+        </div>
+      </div>
+      <div class="founder alia">
+        <div class="ph"><img src="assets/founders/alia.jpeg" alt="Alia"></div>
+        <div>
+          <div class="nm">Alia Almheiri</div>
+          <div class="role">COO · SISTER</div>
+          <div class="bio">Operations, partnerships, culture.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-num">03 / 12</div>
+</section>
+
+<!-- 04 — THE PROOF -->
+<section data-screen-label="04 The Proof">
+  <div class="topbar">
+    <div class="brand"><span class="arabeasy">ARABEASY</span> <span class="sep">·</span> THE PROOF · ROBLOX POC</div>
+    <div class="meta">04 / 12</div>
+  </div>
+
+  <div class="lav-circle" style="width: 540px; height: 540px; right: -180px; bottom: -100px;"></div>
+
+  <div style="flex: 1; display: grid; grid-template-columns: 1.1fr 1fr; gap: 56px; align-items: center; min-height: 0;">
+    <div>
+      <p class="eyebrow lime">Sept 2025 · zero ad spend</p>
+      <div class="mega" style="font-size: 320px; margin-top: 8px;">600<span class="unit">K</span></div>
+      <div class="h-display sm" style="color: var(--white); font-size: 44px; margin-top: 8px;">
+        Players in 4 months. <span style="color: var(--tangerine);">Organic.</span>
+      </div>
+
+      <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; margin-top: 36px;">
+        <div><div style="font-family: var(--f-display); font-weight: 900; font-size: 44px; color: var(--lime); line-height: 1;">95%</div><div style="font-family: var(--f-display); font-weight: 700; font-size: 11px; color: var(--lavender); letter-spacing: .12em; text-transform: uppercase; margin-top: 6px;">Rating</div></div>
+        <div><div style="font-family: var(--f-display); font-weight: 900; font-size: 44px; color: var(--white); line-height: 1;">18m</div><div style="font-family: var(--f-display); font-weight: 700; font-size: 11px; color: var(--lavender); letter-spacing: .12em; text-transform: uppercase; margin-top: 6px;">Avg session</div></div>
+        <div><div style="font-family: var(--f-display); font-weight: 900; font-size: 44px; color: var(--tangerine); line-height: 1;">55K</div><div style="font-family: var(--f-display); font-weight: 700; font-size: 11px; color: var(--lavender); letter-spacing: .12em; text-transform: uppercase; margin-top: 6px;">AED revenue</div></div>
+        <div><div style="font-family: var(--f-display); font-weight: 900; font-size: 22px; color: var(--white); line-height: 1.05;">US·ID<br>KSA·RU<br>UAE</div><div style="font-family: var(--f-display); font-weight: 700; font-size: 11px; color: var(--lavender); letter-spacing: .12em; text-transform: uppercase; margin-top: 6px;">Top markets</div></div>
+      </div>
+    </div>
+
+    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 18px; align-items: start;">
+      <div style="transform: rotate(-3deg); margin-top: 0;">
+        <div class="polaroid" style="width: 100%;">
+          <div class="frame"><img src="assets/gifs/01_intro_countdown.gif" alt="Countdown" /></div>
+          <div class="cap"><span class="live">LIVE</span><span>3-2-1 GO</span></div>
+        </div>
+      </div>
+      <div style="transform: rotate(3deg); margin-top: 30px;">
+        <div class="polaroid" style="width: 100%;">
+          <div class="frame"><img src="assets/gifs/05_mid_race.gif" alt="Mid race" /></div>
+          <div class="cap"><span class="live">LIVE</span><span>PACK FIGHT</span></div>
+        </div>
+      </div>
+      <div style="transform: rotate(2deg); margin-top: -10px;">
+        <div class="polaroid" style="width: 100%;">
+          <div class="frame"><img src="assets/gifs/04_track_climb.gif" alt="Track climb" /></div>
+          <div class="cap"><span class="live">LIVE</span><span>DUBAI TRACK</span></div>
+        </div>
+      </div>
+      <div style="transform: rotate(-2deg);">
+        <div class="polaroid" style="width: 100%;">
+          <div class="frame"><img src="assets/gifs/06_lobby_outro.gif" alt="Lobby" /></div>
+          <div class="cap"><span class="live">LIVE</span><span>COSMETICS</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-num">04 / 12</div>
+</section>
+<!-- 05 — VISION / IP ARC -->
+<section data-screen-label="05 Vision" class="purple-deep">
+  <div class="topbar">
+    <div class="brand"><span class="arabeasy">ARABEASY</span> <span class="sep">·</span> THE VISION · IP ARC</div>
+    <div class="meta">05 / 12</div>
+  </div>
+
+  <div style="flex: 1; display: flex; flex-direction: column; min-height: 0;">
+    <p class="eyebrow lime">An IP plan, not a single game plan</p>
+    <h2 class="h-display" style="margin-top: 12px; font-size: 84px;">One world.<br><em>Four product lines.</em></h2>
+
+    <div class="arc-primary">
+      <div class="arc-stage live">
+        <div class="when">2025 · LIVE</div>
+        <div class="lbl">Roblox POC</div>
+        <div class="desc"><strong>600K players</strong> · <strong>95% rating</strong> · <strong>55K AED revenue</strong></div>
+      </div>
+      <div class="arc-stage build">
+        <div class="when">2026–27 · BUILD</div>
+        <div class="lbl">Unity v2</div>
+        <div class="desc">Mobile-first · PC · Xbox &amp; PlayStation dev programs</div>
+      </div>
+    </div>
+
+    <div class="arc-secondary">
+      <div class="arc-secondary-eyebrow">Beyond the game — the long arc</div>
+      <div class="arc-stage">
+        <div class="when">2027+ · EXPLORE</div>
+        <div class="lbl">Animated IP</div>
+        <div class="desc">In partner conversations · not in this raise</div>
+      </div>
+      <div class="arc-stage">
+        <div class="when">2028+ · LONG ARC</div>
+        <div class="lbl">Licensing</div>
+        <div class="desc">Toys · apparel · F&amp;B</div>
+      </div>
+    </div>
+
+    <div class="foot" style="margin-top: auto;">
+      <span>TODAY IS ABOUT THE GAME</span>
+      <span class="accent">THE GAME UNLOCKS THE REST</span>
+    </div>
+  </div>
+
+  <div class="page-num">05 / 12</div>
+</section>
+
+<!-- 06 — CORE LOOP -->
+<section data-screen-label="06 Core Loop">
+  <div class="topbar">
+    <div class="brand"><span class="arabeasy">ARABEASY</span> <span class="sep">·</span> THE CORE LOOP</div>
+    <div class="meta">06 / 12</div>
+  </div>
+
+  <div style="flex: 1; display: flex; flex-direction: column; justify-content: center; min-height: 0;">
+    <p class="eyebrow lime">Tap the gait. Burst at the right moment.</p>
+    <h2 class="h-display" style="margin-top: 14px; font-size: 76px;">5 seconds to learn.<br><span style="color: var(--tangerine);">Years of mastery.</span></h2>
+
+    <div class="loop-row" style="margin-top: 56px;">
+      <div class="loop-step">
+        <div class="icn">🏇</div>
+        <div class="nn">01</div>
+        <div class="tt">Choose</div>
+        <div class="ss">Pick your hero camel from 13</div>
+        <div class="arr">›</div>
+      </div>
+      <div class="loop-step">
+        <div class="icn">🥁</div>
+        <div class="nn">02</div>
+        <div class="tt">Warm-up</div>
+        <div class="ss">Rhythm mini-game · pre-race buff</div>
+        <div class="arr">›</div>
+      </div>
+      <div class="loop-step hot">
+        <div class="icn">🏁</div>
+        <div class="nn">03</div>
+        <div class="tt">Race</div>
+        <div class="ss">12 players · 3–5 min · GCC tracks</div>
+        <div class="arr">›</div>
+      </div>
+      <div class="loop-step">
+        <div class="icn">🏆</div>
+        <div class="nn">04</div>
+        <div class="tt">Reward</div>
+        <div class="ss">XP · currency · cosmetics</div>
+        <div class="arr">›</div>
+      </div>
+      <div class="loop-step">
+        <div class="icn">💜</div>
+        <div class="nn">05</div>
+        <div class="tt">Bond</div>
+        <div class="ss">Camel grows mood &amp; loyalty with you</div>
+      </div>
+    </div>
+
+    <div style="margin-top: 48px; display: flex; gap: 12px; flex-wrap: wrap; align-items: center;">
+      <span class="tag lime">SKILL OVER SPEND</span>
+      <span class="tag">12 PLAYERS</span>
+      <span class="tag outline">CROSS-PLATFORM</span>
+      <span class="tag outline">FAMILY-SAFE</span>
+      <span class="tag outline">UNITY ENGINE</span>
+    </div>
+  </div>
+
+  <div class="page-num">06 / 12</div>
+</section>
+
+<!-- 07 — HEROES -->
+<section data-screen-label="07 Heroes">
+  <div class="topbar">
+    <div class="brand"><span class="arabeasy">ARABEASY</span> <span class="sep">·</span> 13 HERO CAMELS · THE GOLDEN RULE</div>
+    <div class="meta">07 / 12</div>
+  </div>
+
+  <div style="margin-top: 24px;">
+    <p class="eyebrow">An ensemble IP — co-equal heroes</p>
+    <h2 class="h-display" style="margin-top: 12px; font-size: 72px;">Higher tiers aren't stronger.<br><em>They're sharper.</em></h2>
+  </div>
+
+  <div class="hero-grid-full" style="margin-top: 28px;">
+    <div class="hero-cell starter"><img src="assets/characters/01_desert.png" alt="Desert"><div class="tier">Starter</div><div class="nm">Desert</div></div>
+    <div class="hero-cell starter"><img src="assets/characters/02_twochunk.png" alt="Two Chunk"><div class="tier">Starter</div><div class="nm">Two Chunk</div></div>
+    <div class="hero-cell advanced"><img src="assets/characters/03_fire.png" alt="Fire"><div class="tier">Advanced</div><div class="nm">Fire</div></div>
+    <div class="hero-cell advanced"><img src="assets/characters/04_magma.png" alt="Magma"><div class="tier">Advanced</div><div class="nm">Magma</div></div>
+    <div class="hero-cell special"><img src="assets/characters/05_blocky.png" alt="Blocky"><div class="tier">Special</div><div class="nm">Blocky</div></div>
+    <div class="hero-cell special"><img src="assets/characters/06_unicorn.png" alt="Unicorn"><div class="tier">Special</div><div class="nm">Unicorn</div></div>
+    <div class="hero-cell special"><img src="assets/characters/07_cyborg.png" alt="Cyborg"><div class="tier">Special</div><div class="nm">Cyborg</div></div>
+    <div class="hero-cell special"><img src="assets/characters/08_skeleton.png" alt="Skeleton"><div class="tier">Special</div><div class="nm">Skeleton</div></div>
+    <div class="hero-cell legendary"><img src="assets/characters/09_frost.png" alt="Frost"><div class="tier">Legend</div><div class="nm">Frost</div></div>
+    <div class="hero-cell legendary"><img src="assets/characters/10_golden.png" alt="Golden"><div class="tier">Legend</div><div class="nm">Golden</div></div>
+    <div class="hero-cell legendary"><img src="assets/characters/11_nuclear.png" alt="Nuclear"><div class="tier">Legend</div><div class="nm">Nuclear</div></div>
+    <div class="hero-cell legendary"><img src="assets/characters/12_galaxy.png" alt="Galaxy"><div class="tier">Legend</div><div class="nm">Galaxy</div></div>
+    <div class="hero-cell legendary"><img src="assets/characters/13_diamond.png" alt="Diamond"><div class="tier">Legend</div><div class="nm">Diamond</div></div>
+  </div>
+
+  <div class="foot">
+    <span style="display: flex; gap: 16px; align-items: center;">
+      <span style="display:flex; align-items:center; gap:6px;"><span style="width:10px;height:10px;border-radius:3px;background:var(--lavender);"></span>STARTER</span>
+      <span style="display:flex; align-items:center; gap:6px;"><span style="width:10px;height:10px;border-radius:3px;background:var(--tangerine);"></span>ADVANCED</span>
+      <span style="display:flex; align-items:center; gap:6px;"><span style="width:10px;height:10px;border-radius:3px;background:var(--lime);"></span>SPECIAL</span>
+      <span style="display:flex; align-items:center; gap:6px;"><span style="width:10px;height:10px;border-radius:3px;background:var(--white);"></span>LEGEND</span>
+    </span>
+    <span class="accent">SKILL OVER SPEND</span>
+  </div>
+</section>
+
+<!-- 08 — TRACKS / WORLD -->
+<section data-screen-label="08 World" class="purple-deep">
+  <div class="topbar">
+    <div class="brand"><span class="arabeasy">ARABEASY</span> <span class="sep">·</span> 13 TRACKS · 4 PHASES</div>
+    <div class="meta">08 / 12</div>
+  </div>
+
+  <div style="margin-top: 24px;">
+    <p class="eyebrow lime">Real landmarks. Real heritage.</p>
+    <h2 class="h-display sm" style="margin-top: 10px;">From Burj Khalifa<br><em>to Al Ain Oasis.</em></h2>
+  </div>
+
+  <div class="track-table">
+    <div class="track-row">
+      <div class="ph">PHASE 01<span class="pn">Original</span></div>
+      <div class="cities"><span>Dubai</span><span>Abu Dhabi</span><span>Sharjah</span></div>
+      <div class="ct">3</div>
+    </div>
+    <div class="track-row featured">
+      <div class="ph">PHASE 02 · LAUNCH<span class="pn">Unity v2 · 2027</span></div>
+      <div class="cities"><span>Riyadh</span><span>Doha</span><span>Manama</span><span>Muscat</span><span>Kuwait</span><span>NEOM</span><span>Al Ain</span></div>
+      <div class="ct">7</div>
+    </div>
+    <div class="track-row">
+      <div class="ph">PHASE 03<span class="pn">Expansion · Yr 2</span></div>
+      <div class="cities"><span>Abha</span><span>Salalah</span><span>Barakah</span></div>
+      <div class="ct">3</div>
+    </div>
+    <div class="track-row">
+      <div class="ph">PHASE 04<span class="pn">Seasonal · Live-ops</span></div>
+      <div class="cities"><span>Eid Loop</span><span>National Day</span><span>Khareef</span><span>Brand drops</span></div>
+      <div class="ct" style="color: var(--lavender);">∞</div>
+    </div>
+  </div>
+
+  <div class="foot">
+    <span>BOND · MOOD · LOYALTY MECHANICS LAYERED ON TOP</span>
+    <span class="accent">CONTENT NOBODY ELSE CAN CREDIBLY MAKE</span>
+  </div>
+</section>
+
+<!-- 09 — COMPETITIVE LANDSCAPE -->
+<section data-screen-label="09 Competitive">
+  <div class="topbar">
+    <div class="brand"><span class="arabeasy">ARABEASY</span> <span class="sep">·</span> COMPETITIVE LANDSCAPE</div>
+    <div class="meta">09 / 12</div>
+  </div>
+
+  <div style="margin-top: 24px;">
+    <p class="eyebrow">Nobody owns this category</p>
+    <h2 class="h-display sm" style="margin-top: 10px;">We own<br><em>the white space.</em></h2>
+  </div>
+
+  <div class="comp-grid">
+    <div class="comp-cell">
+      <div class="cat">KART</div>
+      <div class="nm">Mario Kart</div>
+      <div class="why">Closed platform · Western IP · no live-ops cadence</div>
+    </div>
+    <div class="comp-cell">
+      <div class="cat">SIM</div>
+      <div class="nm">Forza · GT</div>
+      <div class="why">Adult demo · realism-first · no narrative</div>
+    </div>
+    <div class="comp-cell">
+      <div class="cat">COLLECTION</div>
+      <div class="nm">Pet Sim</div>
+      <div class="why">Roblox-locked · no racing depth · no IP arc</div>
+    </div>
+  </div>
+
+  <div class="comp-hero">
+    <div>
+      <div class="cat">FUSION · NEW CATEGORY</div>
+      <div class="nm">Camelverse</div>
+    </div>
+    <div class="why">Hero racing + rhythm + heritage IP. Cross-platform · family-safe · cosmetic-only. The first GCC-born racing IP built for global scale.</div>
+    <div class="badge">WE INVENT IT</div>
+  </div>
+
+  <div class="foot">
+    <span>EVERYONE COMPETES IN A KNOWN BOX</span>
+    <span class="accent">WE DEFINE A NEW ONE</span>
+  </div>
+</section>
+
+<!-- 10 — MONETIZATION + GTM -->
+<section data-screen-label="10 Monetization & GTM" class="indigo">
+  <div class="topbar" style="border-bottom-color: var(--lime);">
+    <div class="brand"><span class="arabeasy">ARABEASY</span> <span class="sep">·</span> COSMETIC-ONLY · GO-TO-MARKET</div>
+    <div class="meta">10 / 12</div>
+  </div>
+
+  <div style="margin-top: 24px;">
+    <p class="eyebrow lime">Already proven · launching into seasons</p>
+    <h2 class="h-display" style="margin-top: 10px; font-size: 70px;">55K AED already earned.<br><em>Zero pay-to-win.</em></h2>
+  </div>
+
+  <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 36px;">
+    <div class="mini-card" style="background: rgba(255,255,255,.08);">
+      <div class="lab">01 · TOP — LIVE</div>
+      <div class="val">600K Roblox base</div>
+      <div class="sub">TikTok 70K+ views · Discord · Instagram · Snapchat</div>
+    </div>
+    <div class="mini-card" style="background: rgba(255,255,255,.08);">
+      <div class="lab" style="color: var(--tangerine);">02 · MID</div>
+      <div class="val">Game Forward · DEF</div>
+      <div class="sub">Steam wishlists · Gamescom · GDC · Gamers8 KSA</div>
+    </div>
+    <div class="mini-card" style="background: rgba(255,255,255,.08);">
+      <div class="lab" style="color: var(--white);">03 · CULTURE</div>
+      <div class="val">Eid · National Day · Khareef</div>
+      <div class="sub">Live-op seasons land into real moments</div>
+    </div>
+  </div>
+
+  <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 24px; padding-top: 20px; border-top: 2px solid var(--lime);">
+    <div><div style="font-family: var(--f-display); font-weight: 800; font-size: 11px; letter-spacing: .14em; color: var(--lime); text-transform: uppercase;">Cosmetics</div><div style="font-family: var(--f-display); font-weight: 700; font-size: 14px; color: var(--white); margin-top: 8px; line-height: 1.3;">Skins · trails · emotes</div></div>
+    <div><div style="font-family: var(--f-display); font-weight: 800; font-size: 11px; letter-spacing: .14em; color: var(--lime); text-transform: uppercase;">Battle Pass</div><div style="font-family: var(--f-display); font-weight: 700; font-size: 14px; color: var(--white); margin-top: 8px; line-height: 1.3;">Seasonal themes</div></div>
+    <div><div style="font-family: var(--f-display); font-weight: 800; font-size: 11px; letter-spacing: .14em; color: var(--lime); text-transform: uppercase;">Brand Drops</div><div style="font-family: var(--f-display); font-weight: 700; font-size: 14px; color: var(--white); margin-top: 8px; line-height: 1.3;">Versace · Al-Futtaim</div></div>
+    <div><div style="font-family: var(--f-display); font-weight: 800; font-size: 11px; letter-spacing: .14em; color: var(--lime); text-transform: uppercase;">Retention</div><div style="font-family: var(--f-display); font-weight: 700; font-size: 14px; color: var(--white); margin-top: 8px; line-height: 1.3;">70–85% across platforms</div></div>
+  </div>
+
+  <div class="page-num">10 / 12</div>
+</section>
+
+<!-- 11 — TIMELINE + MILESTONES + BUDGET CHART -->
+<section data-screen-label="11 Timeline & Budget">
+  <div class="topbar">
+    <div class="brand"><span class="arabeasy">ARABEASY</span> <span class="sep">·</span> TIMELINE · MILESTONES · BUDGET</div>
+    <div class="meta">11 / 12</div>
+  </div>
+
+  <div style="margin-top: 22px;">
+    <p class="eyebrow">12 months with Cubix · 9 FTE</p>
+    <h2 class="h-display sm" style="margin-top: 8px; font-size: 48px;"></h2>
+  </div>
+
+  <!-- Gantt -->
+  <div class="gantt" style="margin-top: 28px;">
+    <div class="head first">WORKSTREAM</div>
+    <div class="head">Q3 '26</div>
+    <div class="head">Q4 '26</div>
+    <div class="head">Q1 '27</div>
+    <div class="head">Q2 '27</div>
+    <div class="head">Q3 '27</div>
+    <div class="head">Q4 '27</div>
+
+    <div class="row-lab">Pre-production</div>
+    <div class="track">
+      <div class="tick"></div><div class="tick"></div><div class="tick"></div><div class="tick"></div><div class="tick"></div><div class="tick"></div>
+      <div class="bar" style="left: 1%; width: 15%;">VERTICAL SLICE</div>
+    </div>
+
+    <div class="row-lab">Alpha build</div>
+    <div class="track">
+      <div class="tick"></div><div class="tick"></div><div class="tick"></div><div class="tick"></div><div class="tick"></div><div class="tick"></div>
+      <div class="bar tang" style="left: 17%; width: 32%;">ALPHA · CORE LOOP LOCKED</div>
+    </div>
+
+    <div class="row-lab">Beta &amp; polish</div>
+    <div class="track">
+      <div class="tick"></div><div class="tick"></div><div class="tick"></div><div class="tick"></div><div class="tick"></div><div class="tick"></div>
+      <div class="bar lav" style="left: 34%; width: 31%;">BETA · FEATURE COMPLETE</div>
+    </div>
+
+    <div class="row-lab" style="color: var(--lime);">★ Mobile launch</div>
+    <div class="track">
+      <div class="tick"></div><div class="tick"></div><div class="tick"></div><div class="tick"></div><div class="tick"></div><div class="tick"></div>
+      <div class="ms" style="left: 58.5%;">★</div>
+    </div>
+
+    <div class="row-lab">PC · console</div>
+    <div class="track">
+      <div class="tick"></div><div class="tick"></div><div class="tick"></div><div class="tick"></div><div class="tick"></div><div class="tick"></div>
+      <div class="bar tang" style="left: 67%; width: 14%;">PC · STEAM</div>
+      <div class="bar white" style="left: 83%; width: 16%;">XBOX · PS DEV PROGRAMS</div>
+    </div>
+
+    <div class="row-lab">Live ops</div>
+    <div class="track" style="border-bottom: none;">
+      <div class="tick"></div><div class="tick"></div><div class="tick"></div><div class="tick"></div><div class="tick"></div><div class="tick"></div>
+      <div class="bar lav" style="left: 51%; width: 48%;">3 SEASONS · EID · NAT'L DAY · KHAREEF</div>
+    </div>
+  </div>
+
+  <!-- Budget donut -->
+  <div class="donut-wrap" style="margin-top: 32px;">
+    <div class="donut">
+      <svg viewBox="0 0 120 120">
+        <circle cx="60" cy="60" r="50" fill="none" stroke="rgba(255,255,255,.08)" stroke-width="18"/>
+        <!-- Eng 46% -->
+        <circle cx="60" cy="60" r="50" fill="none" stroke="#F58A1C" stroke-width="18" stroke-dasharray="144.5 314.16" stroke-dashoffset="0"/>
+        <!-- Art 34% -->
+        <circle cx="60" cy="60" r="50" fill="none" stroke="#A5F600" stroke-width="18" stroke-dasharray="106.8 314.16" stroke-dashoffset="-144.5"/>
+        <!-- QA+PM 20% -->
+        <circle cx="60" cy="60" r="50" fill="none" stroke="#B295CC" stroke-width="18" stroke-dasharray="62.83 314.16" stroke-dashoffset="-251.3"/>
+      </svg>
+      <div class="center">
+        <div class="total">$420K</div>
+        <div class="lbl">12-month build</div>
+      </div>
+    </div>
+
+    <div class="budget-legend">
+      <div class="item">
+        <div class="sw" style="background: var(--tangerine);"></div>
+        <div class="nm">Engineering<span class="sub">4 FTE · gameplay · netcode · platforms</span></div>
+        <div class="pct" style="color: var(--tangerine);">46%</div>
+        <div class="am">$192K</div>
+      </div>
+      <div class="item">
+        <div class="sw" style="background: var(--lime);"></div>
+        <div class="nm">Art<span class="sub">3 FTE · characters · environments · VFX</span></div>
+        <div class="pct">34%</div>
+        <div class="am">$144K</div>
+      </div>
+      <div class="item">
+        <div class="sw" style="background: var(--lavender);"></div>
+        <div class="nm">QA &amp; PM<span class="sub">2 FTE · testing · live-ops · production</span></div>
+        <div class="pct" style="color: var(--lavender);">20%</div>
+        <div class="am">$84K</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-num">11 / 12</div>
+</section>
+
+<!-- 12 — THE ASK -->
+<section data-screen-label="12 The Ask" class="purple-deep" data-deck-last-visible="">
+  <div class="topbar">
+    <div class="brand"><span class="arabeasy">ARABEASY</span> <span class="sep">·</span> THE ASK</div>
+    <div class="meta">12 / 12 · CLOSE</div>
+  </div>
+
+  <div class="lav-circle" style="width: 600px; height: 600px; right: -180px; bottom: -120px;"></div>
+
+  <div style="flex: 1; display: flex; flex-direction: column; justify-content: center; min-height: 0;">
+    <p class="eyebrow lime">12-month Unity build · 9 FTE · 3 live-op seasons</p>
+
+    <div style="display: grid; grid-template-columns: auto 1fr; gap: 56px; align-items: end; margin-top: 18px;">
+      <div class="mega" style="font-size: 360px;">$420K</div>
+      <div style="padding-bottom: 40px;">
+        <div class="h-display sm" style="color: var(--white); font-size: 44px;">
+          Mobile-first. Then PC. Then console —<br>
+          <span style="color: var(--tangerine);">earning our way into Xbox and PlayStation's dev programs.</span>
+        </div>
+      </div>
+    </div>
+
+    <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; padding-top: 26px; border-top: 1px solid var(--rule); margin-top: 40px;">
+      <div><div style="font-family: var(--f-display); font-weight: 700; font-size: 12px; letter-spacing: .18em; color: var(--lavender);">EMAIL</div><div style="font-family: var(--f-display); font-weight: 800; font-size: 22px; color: var(--lime); margin-top: 6px;">Saeed@arabeasymedia.com</div></div>
+      <div><div style="font-family: var(--f-display); font-weight: 700; font-size: 12px; letter-spacing: .18em; color: var(--lavender);">FOUNDERS</div><div style="font-family: var(--f-display); font-weight: 800; font-size: 22px; color: var(--white); margin-top: 6px;">Saeed &amp; Alia Almheiri</div></div>
+      <div><div style="font-family: var(--f-display); font-weight: 700; font-size: 12px; letter-spacing: .18em; color: var(--lavender);">CLOSE</div><div style="font-family: var(--f-display); font-weight: 800; font-size: 22px; color: var(--tangerine); margin-top: 6px;">Let's race together.</div></div>
+    </div>
+  </div>
+</section>
+
+</deck-stage>
+
+<!-- Rotate hint for mobile portrait -->
+<div class="rotate-hint" id="rotateHint" role="dialog" aria-label="Rotate device">
+  <div class="ico">📱↻</div>
+  <h3>Rotate for the best view</h3>
+  <p>This deck is designed in 16:9. Turn your phone sideways for full-screen slides.</p>
+  <button type="button" id="rotateContinue">Continue anyway</button>
+</div>
+
+<!-- Presentation chrome -->
+<div class="deck-ui" id="deckUI">
+  <div class="deck-progress"><i id="deckProg"></i></div>
+
+  <div class="deck-tap left" id="tapLeft" aria-label="Previous slide"></div>
+  <div class="deck-tap right" id="tapRight" aria-label="Next slide"></div>
+
+  <div class="deck-bar" role="toolbar" aria-label="Deck controls">
+    <button class="deck-btn" id="btnPrev" aria-label="Previous slide" title="Previous (←)">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18 9 12l6-6"/></svg>
+    </button>
+    <div class="deck-count"><b id="cntCur">1</b><span style="opacity:.5;margin:0 4px;">/</span><span id="cntTot">12</span></div>
+    <button class="deck-btn" id="btnNext" aria-label="Next slide" title="Next (→)">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg>
+    </button>
+    <span style="width:1px;height:20px;background:rgba(255,255,255,.15);margin:0 4px;"></span>
+    <button class="deck-btn" id="btnFs" aria-label="Toggle fullscreen" title="Fullscreen (F)">
+      <svg id="fsIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>
+    </button>
+  </div>
+</div>
+
+<script>
+(function () {
+  const stage = document.querySelector('deck-stage');
+  const ui = document.getElementById('deckUI');
+  const prog = document.getElementById('deckProg');
+  const cntCur = document.getElementById('cntCur');
+  const cntTot = document.getElementById('cntTot');
+  const btnPrev = document.getElementById('btnPrev');
+  const btnNext = document.getElementById('btnNext');
+  const btnFs = document.getElementById('btnFs');
+  const tapL = document.getElementById('tapLeft');
+  const tapR = document.getElementById('tapRight');
+  const rotateHint = document.getElementById('rotateHint');
+  const rotateContinue = document.getElementById('rotateContinue');
+
+  const slides = Array.from(stage.querySelectorAll(':scope > section'));
+  const total = slides.length;
+  cntTot.textContent = total;
+
+  let cur = 0;
+
+  function getCurrent() {
+    if (typeof stage.index === 'number') return stage.index;
+    return cur;
+  }
+
+  function go(idx) {
+    idx = Math.max(0, Math.min(total - 1, idx));
+    if (typeof stage.goTo === 'function') {
+      try { stage.goTo(idx); } catch (e) {}
+    } else {
+      slides.forEach((s, i) => {
+        if (i === idx) s.setAttribute('data-deck-active', '');
+        else s.removeAttribute('data-deck-active');
+      });
+    }
+    cur = idx;
+    update();
+  }
+
+  function next() { go(cur + 1); }
+  function prev() { go(cur - 1); }
+
+  function update() {
+    cntCur.textContent = cur + 1;
+    prog.style.width = (((cur + 1) / total) * 100) + '%';
+    btnPrev.disabled = cur === 0;
+    btnNext.disabled = cur === total - 1;
+  }
+
+  // Activity tracking — fade toolbar in/out
+  let activityTimer;
+  function poke() {
+    ui.classList.add('is-active');
+    clearTimeout(activityTimer);
+    activityTimer = setTimeout(() => ui.classList.remove('is-active'), 2200);
+  }
+  ['mousemove','mousedown','keydown','touchstart','touchmove','wheel'].forEach(ev => {
+    window.addEventListener(ev, poke, { passive: true });
+  });
+  poke();
+
+  // Wire UI
+  btnPrev.addEventListener('click', prev);
+  btnNext.addEventListener('click', next);
+  tapL.addEventListener('click', prev);
+  tapR.addEventListener('click', next);
+
+  // Fullscreen
+  function isFs() { return !!(document.fullscreenElement || document.webkitFullscreenElement); }
+  function toggleFs() {
+    const root = document.documentElement;
+    if (!isFs()) {
+      (root.requestFullscreen || root.webkitRequestFullscreen).call(root).catch(()=>{});
+    } else {
+      (document.exitFullscreen || document.webkitExitFullscreen).call(document).catch(()=>{});
+    }
+  }
+  btnFs.addEventListener('click', toggleFs);
+
+  // Keyboard
+  window.addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowRight' || e.key === 'PageDown' || e.key === ' ') { next(); e.preventDefault(); }
+    else if (e.key === 'ArrowLeft' || e.key === 'PageUp') { prev(); e.preventDefault(); }
+    else if (e.key === 'Home') { go(0); e.preventDefault(); }
+    else if (e.key === 'End') { go(total - 1); e.preventDefault(); }
+    else if (e.key === 'f' || e.key === 'F') { toggleFs(); e.preventDefault(); }
+  });
+
+  // Touch swipe (in addition to tap zones)
+  let tx = 0, ty = 0, ts = 0;
+  window.addEventListener('touchstart', (e) => {
+    if (e.touches.length !== 1) return;
+    tx = e.touches[0].clientX; ty = e.touches[0].clientY; ts = Date.now();
+  }, { passive: true });
+  window.addEventListener('touchend', (e) => {
+    const t = e.changedTouches[0]; if (!t) return;
+    const dx = t.clientX - tx, dy = t.clientY - ty, dt = Date.now() - ts;
+    if (dt < 600 && Math.abs(dx) > 60 && Math.abs(dx) > Math.abs(dy) * 1.4) {
+      dx < 0 ? next() : prev();
+    }
+  }, { passive: true });
+
+  // Sync cur from deck-stage events
+  stage.addEventListener('slidechange', (e) => {
+    cur = (e.detail && typeof e.detail.index === 'number') ? e.detail.index : getCurrent();
+    update();
+  });
+
+  // Initial state — wait for component to be defined and slides ready
+  (async () => {
+    try { await customElements.whenDefined('deck-stage'); } catch (e) {}
+    // Deep-link: open at #N (1-indexed) if present
+    const m = location.hash.match(/^#(\d+)$/);
+    if (m) {
+      const target = Math.max(1, Math.min(total, parseInt(m[1], 10))) - 1;
+      go(target);
+    } else {
+      cur = getCurrent();
+      update();
+    }
+  })();
+
+  // Rotate hint
+  if (rotateContinue) {
+    rotateContinue.addEventListener('click', () => rotateHint.classList.add('dismissed'));
+  }
+})();
+</script>
+
+</body></html>
